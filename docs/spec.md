@@ -3,7 +3,7 @@
 Written by the Analyst from: CV and LinkedIn PDF.
 
 ## Who
-Mohamed Abdallah Youssef, Software Engineer | Front-End Developer | Shopify Developer.
+Mohamed Abdallah, Software Engineer | Front-End Developer | Shopify Developer.
 
 ## Goal
 Find a job, win freelance clients, get speaking invitations, and connect with a community. Available now.
@@ -22,7 +22,7 @@ English (en).
 - Bio: 3 paragraphs.
 - Projects: none yet (skipped; projects in the resume had no GitHub URLs, so key work is mentioned in the bio instead).
 - Links: LinkedIn, Portfolio (`mohamed-abdallah.vercel.app`), LeetCode, Sololearn, and Email.
-- CV: experience (5 entries), education (2 entries), and skills (27 items).
+- CV: experience (4 entries), education (2 entries), and skills (27 items).
 - Certifications and events: 2 certifications/courses with known issue dates, and 1 event (DevFest Cairo '26 workshop).
 
 ## Left out on purpose

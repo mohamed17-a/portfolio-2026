@@ -1,11 +1,11 @@
 {
   "$schema": "./content.schema.json",
   "language": "en",
-  "name": "Mohamed Abdallah Youssef",
+  "name": "Mohamed Abdallah",
   "headline": "Software Engineer | Front-End Developer | Shopify Developer",
   "photo": {
     "src": "assets/photo.webp",
-    "alt": "Mohamed Abdallah Youssef wearing a black zip-up jacket, sitting outside a cafe at night"
+    "alt": "Mohamed Abdallah wearing a black zip-up jacket, sitting outside a cafe at night"
   },
   "pitch": "I build fast, accessible websites for business.",
   "highlights": [
@@ -47,13 +47,6 @@
         "start": "2024-11",
         "end": "present",
         "summary": "Delivered 130+ Shopify projects globally, customizing themes with Liquid, JavaScript, HTML, and CSS, building custom storefront features, app integrations, SEO, and speed optimizations."
-      },
-      {
-        "role": "Frontend Developer | Shopify Developer",
-        "organization": "Upwork",
-        "start": "2024-03",
-        "end": "present",
-        "summary": "Freelance frontend and Shopify development across Online Store 2.0 theme customization, integrations, migrations, and performance optimization."
       },
       {
         "role": "STEAM & Robotics Instructor (part-time)",
