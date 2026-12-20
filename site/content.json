@@ -1,79 +1,154 @@
 {
   "$schema": "./content.schema.json",
   "language": "en",
-  "name": "Ada Example",
-  "headline": "Frontend developer who likes fast, accessible web pages",
+  "name": "Mohamed Abdallah Youssef",
+  "headline": "Software Engineer | Front-End Developer | Shopify Developer",
   "photo": {
-    "src": "assets/avatar.svg",
-    "alt": "Ada Example's avatar: a simple drawing of a head and shoulders in two shades of grey"
+    "src": "assets/photo.webp",
+    "alt": "Mohamed Abdallah Youssef wearing a black zip-up jacket, sitting outside a cafe at night"
   },
-  "pitch": "I build small, fast websites that everyone can use, and I explain every choice in plain words.",
+  "pitch": "I build fast, accessible websites for business.",
   "highlights": [
-    { "text": "Every page I look after scores 100 for accessibility in Lighthouse" },
-    { "text": "Five years of teaching maths: I make technical choices easy to follow" },
-    { "text": "Two open-source projects on GitHub", "url": "https://github.com/octocat" }
+    { "text": "Delivered 130+ Shopify projects for clients across North America, Europe, Australia, and the Middle East" },
+    { "text": "Resolved 8 styling bugs and implemented 2 new features during the ILLA Holding internship" },
+    { "text": "EF SET English Certificate score of 73/100 (C2 Proficient in Reading and Listening)" }
   ],
   "availability": {
-    "text": "Open to junior frontend roles from January 2027.",
+    "text": "Available now for frontend or Shopify roles, freelance projects, speaking invitations, and community collaborations.",
     "actionLabel": "Write to me",
-    "actionUrl": "mailto:ada@example.com"
+    "actionUrl": "mailto:moabdallah7.office@gmail.com"
   },
-  "location": { "city": "Milan", "country": "Italy", "timeZone": "Europe/Rome" },
+  "location": {
+    "city": "Cairo",
+    "country": "Egypt",
+    "timeZone": "Africa/Cairo"
+  },
   "languages": [
-    { "name": "English", "level": "native" },
-    { "name": "Italian", "level": "B2" }
+    { "name": "Arabic", "level": "native" },
+    { "name": "English", "level": "C1" }
   ],
   "bio": [
-    "I build small, fast websites and the tools around them. Before I wrote code, I taught maths, so I still enjoy explaining things simply.",
-    "This is a sample portfolio of a fictional person. Replace it with your own story."
-  ],
-  "projects": [
-    {
-      "title": "Tide Tables",
-      "description": "A tiny web app that shows today's tides for a chosen harbour, built with plain HTML, CSS and JavaScript.",
-      "github": "https://github.com/octocat/Hello-World"
-    },
-    {
-      "title": "Reading Log",
-      "description": "A static site that lists the books I read, generated from one JSON file.",
-      "github": "https://github.com/octocat/Spoon-Knife",
-      "url": "https://octocat.github.io/Spoon-Knife/"
-    }
+    "I am a Software Engineer, Frontend Developer, and Shopify Developer based in Cairo, Egypt, with a Computer Science degree from the Faculty of Computers and Artificial Intelligence at Helwan University. I work with React, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS, Ant Design, and Shopify Liquid to build responsive, maintainable interfaces and custom e-commerce storefronts.",
+    "I have delivered 130+ Shopify projects for clients across North America, Europe, Australia, and the Middle East—covering Online Store 2.0 themes, custom Liquid sections, multi-currency and multilingual setups, app integrations, SEO, and speed optimization. Alongside Shopify work such as OLYIA and Golden Era Walls, I have built full-stack and bilingual web applications including the Dar-Alkhibra corporate website and the Goldabikia ERP system.",
+    "I previously interned as a Frontend Developer at ILLA Holding and completed the DEPI React Web Developer program and Udacity's Front-End Web Development Nano Degree. I also taught robotics and programming to students aged 6 to 18 at Techademics, participating in competitions such as FIRST LEGO League."
   ],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/octocat" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ada-example" },
-    { "label": "Email", "url": "mailto:ada@example.com" }
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mohamedabdallah17" },
+    { "label": "Portfolio", "url": "https://mohamed-abdallah.vercel.app/" },
+    { "label": "LeetCode", "url": "https://leetcode.com/MoAbdallah17/" },
+    { "label": "Sololearn", "url": "https://www.sololearn.com/en/profile/11473020" },
+    { "label": "Email", "url": "mailto:moabdallah7.office@gmail.com" }
   ],
   "cv": {
     "experience": [
       {
-        "role": "Junior Frontend Developer",
-        "organization": "Example Studio",
-        "start": "2024",
+        "role": "Shopify Developer (full-time, remote)",
+        "organization": "Shopify Bits (Agency) | Upwork",
+        "start": "2024-11",
         "end": "present",
-        "summary": "Build and maintain marketing sites; brought every page to a Lighthouse accessibility score of 100."
+        "summary": "Delivered 130+ Shopify projects globally, customizing themes with Liquid, JavaScript, HTML, and CSS, building custom storefront features, app integrations, SEO, and speed optimizations."
       },
       {
-        "role": "Maths Teacher",
-        "organization": "Example Secondary School",
-        "start": "2019",
-        "end": "2024",
-        "summary": "Taught maths to students aged 11 to 16 and ran the after-school coding club."
+        "role": "Frontend Developer | Shopify Developer",
+        "organization": "Upwork",
+        "start": "2024-03",
+        "end": "present",
+        "summary": "Freelance frontend and Shopify development across Online Store 2.0 theme customization, integrations, migrations, and performance optimization."
+      },
+      {
+        "role": "STEAM & Robotics Instructor (part-time)",
+        "organization": "Techademics",
+        "start": "2025-08",
+        "end": "2026-07",
+        "summary": "Taught robotics and programming to students aged 6 to 18 and participated in competitions such as FIRST LEGO League."
+      },
+      {
+        "role": "Front-end Developer Intern",
+        "organization": "ILLA Holding",
+        "start": "2024-08",
+        "end": "2024-10",
+        "summary": "Resolved 8 layout styling bugs and implemented 2 new features with React, Next.js, and Ant Design across logistics and supply chain products."
+      },
+      {
+        "role": "React Web Developer Trainee",
+        "organization": "Digital Egypt Pioneers Initiative (DEPI)",
+        "start": "2024-04",
+        "end": "2024-11",
+        "summary": "Completed an 8-month React and MERN stack web development training program."
       }
     ],
     "education": [
       {
-        "title": "Web Development Bootcamp",
-        "organization": "Example Academy",
-        "year": "2023"
+        "title": "Professional Front-End Web Development Nano Degree",
+        "organization": "Udacity",
+        "year": "2022"
       },
       {
-        "title": "BSc Mathematics",
-        "organization": "Example University",
-        "year": "2018"
+        "title": "Bachelor's degree in Computer Science",
+        "organization": "Faculty of Computers and Artificial Intelligence, Helwan University",
+        "year": "2022"
       }
     ],
-    "skills": ["HTML", "CSS", "JavaScript", "Accessibility", "Git"]
-  }
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Angular",
+      "Tailwind CSS",
+      "Bootstrap",
+      "Ant Design",
+      "Shopify Liquid",
+      "Git",
+      "GitHub",
+      "SOLID Principles",
+      "OOP",
+      "Agile",
+      "MySQL",
+      "MongoDB",
+      "Unit Testing",
+      "Postman",
+      "Jira",
+      "ClickUp",
+      "Claude Code",
+      "Gemini",
+      "Codex"
+    ]
+  },
+  "builtAt": {
+    "event": "DevFest Cairo '26",
+    "date": "2026-12-19"
+  },
+  "events": [
+    {
+      "name": "DevFest Cairo '26",
+      "date": "2026-12-19",
+      "city": "Cairo",
+      "role": "attendee",
+      "sessions": [
+        {
+          "type": "workshop",
+          "title": "AI-Native Web Development, Hands-On"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Professional Front-End Web Development Nano Degree",
+      "issuer": "Udacity",
+      "kind": "course",
+      "issued": "2022-12"
+    },
+    {
+      "name": "MERN Stack Professional 8-Month Training",
+      "issuer": "Digital Egypt Pioneers Initiative (DEPI)",
+      "kind": "course",
+      "issued": "2024-11"
+    }
+  ]
 }
